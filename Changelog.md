@@ -5,6 +5,15 @@
 * Added `FloatingActionMenu#setClosedOnTouchOutside(boolean)` option to allow the menu to be closed on touch outside (don't forget to set the menu's width and height to `match_parent`)
 * Fixed FloatingActionMenu paddings support
 * Min API level was to 14
+* Added ability to set FloatingActionMenu normal/pressed/ripple colors programmatically:
+```
+FloatingActionMenu#setMenuButtonColorNormal(int)
+FloatingActionMenu#setMenuButtonColorNormalResId(int)
+FloatingActionMenu#setMenuButtonColorPressed(int)
+FloatingActionMenu#setMenuButtonColorPressedResId(int)
+FloatingActionMenu#setMenuButtonColorRipple(int)
+FloatingActionMenu#setMenuButtonColorRippleResId(int)
+```
 
 ## v1.2.0
 * Added option to set FloatingActionMenu's icon custom animations using AnimatorSet (see sample for usage)
