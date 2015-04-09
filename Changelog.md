@@ -6,7 +6,7 @@
 * Fixed FloatingActionMenu paddings support
 * Min API level was to 14
 * Added ability to set FloatingActionMenu normal/pressed/ripple colors programmatically:
-```
+```Java
 FloatingActionMenu#setMenuButtonColorNormal(int)
 FloatingActionMenu#setMenuButtonColorNormalResId(int)
 FloatingActionMenu#setMenuButtonColorPressed(int)
