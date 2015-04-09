@@ -4,7 +4,7 @@
 * Added support for `match_parent` value for width and height attributes
 * Added `FloatingActionMenu#setClosedOnTouchOutside(boolean)` option to allow the menu to be closed on touch outside (don't forget to set the menu's width and height to `match_parent`)
 * Fixed FloatingActionMenu paddings support
-* Min API level was to 14
+* Min API level was set to 14
 * Added ability to set FloatingActionMenu normal/pressed/ripple colors programmatically:
 ```Java
 FloatingActionMenu#setMenuButtonColorNormal(int)
