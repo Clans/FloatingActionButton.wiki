@@ -1,7 +1,7 @@
 # Changelog
 ## v1.4.0
 * Added native elevation support
-* **Added new `fab_elevationCompat` attribute and `FloatingActionButton#setElevationCompat(float)` method that lets you set almost identical UX using the material elevation feature**
+* **Added new `fab_elevationCompat` attribute and `FloatingActionButton#setElevationCompat(float)` method that lets you set almost identical UX using the material elevation feature** (see sample for usage)
 * Improved transparency support for buttons and labels
 * Fixed ripple animation bug on Android 5.1
 
