@@ -1,10 +1,10 @@
 # Changelog
 ## v1.5.0
-* **Added circle progress to the `FloatingActionButton`**
+* **Added circle progress to the `FloatingActionButton`** (*progress and indeterminate state)*
 * Added option to add menu buttons programmatically
 * Added option to expand menu to the bottom
-* Added option to dim `FloatinActionMenu`'s background
-* Added option to show labels to the right of the menu
+* Added option to dim `FloatinActionMenu`'s background (*just set the desired color and it will smoothly animate its alpha from 0 to your value*)
+* Added option to show labels to the right of the menu (*default labels and button's icon animations will automatically change according to the labels position*)
 
 ## v1.4.0
 * Added native elevation support
