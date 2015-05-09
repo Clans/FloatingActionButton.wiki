@@ -1,4 +1,11 @@
 # Changelog
+## v1.5.0
+* **Added circle progress to the `FloatingActionButton`**
+* Added option to add menu buttons programmatically
+* Added option to expand menu to the bottom
+* Added option to dim `FloatinActionMenu`'s background
+* Added option to show labels to the right of the menu
+
 ## v1.4.0
 * Added native elevation support
 * **Added new `fab_elevationCompat` attribute and `FloatingActionButton#setElevationCompat(float)` method that lets you set almost identical UX using the material elevation feature** (see sample for usage)
