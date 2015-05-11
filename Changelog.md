@@ -5,6 +5,7 @@
 * Added option to expand menu to the bottom
 * Added option to dim `FloatinActionMenu`'s background (*just set the desired color and it will smoothly animate its alpha from 0 to your value*)
 * Added option to show labels to the right of the menu (*default labels and button's icon animations will automatically change according to the labels position*)
+* `FloatingActionButton` is now clickable by default
 
 ## v1.4.0
 * Added native elevation support
