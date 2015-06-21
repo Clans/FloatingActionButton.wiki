@@ -1,4 +1,9 @@
 # Changelog
+## v1.5.1
+* Fixed FloatingActionMenu animation. The animation wasn't cancelling on multiple tap.
+* Added disabled state for the FloatingActionButton which also works for button's label. Usage: `FloatingActionButton.setEnabled(false)`.
+* Added option to hide the button and its label from the menu using the `FloatingActionButton.setVisibility(GONE)` method.
+
 ## v1.5.0
 * **Added circle progress to the `FloatingActionButton`** (*progress and indeterminate state)*
 * Added option to add menu buttons programmatically
