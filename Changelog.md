@@ -1,4 +1,7 @@
 # Changelog
+## v1.5.2
+* Fixed FloatingActionMenu's height calculation
+
 ## v1.5.1
 * Fixed FloatingActionMenu animation. The animation wasn't cancelling on multiple tap.
 * Added disabled state for the FloatingActionButton which also works for button's label. Usage: `FloatingActionButton.setEnabled(false)`.
