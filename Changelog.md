@@ -1,4 +1,7 @@
 # Changelog
+## v1.5.3
+* FloatingActionMenu's height was measured wrong when `menu_buttonSpacing` not equals to 0.
+
 ## v1.5.2
 * Fixed FloatingActionMenu's height calculation
 
