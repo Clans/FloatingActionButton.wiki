@@ -1,4 +1,9 @@
 # Changelog
+## v1.5.4
+* Fixed issue when the button's color was set to disabled after pressing on its label on Android < 5.0 (issue [#82](https://github.com/Clans/FloatingActionButton/issues/82)).
+* Fixed issue with button's label visibility (issue [#85](https://github.com/Clans/FloatingActionButton/issues/85)).
+* Fixed wrong FAM animation on some devices (issue [#78](https://github.com/Clans/FloatingActionButton/issues/78)).
+
 ## v1.5.3
 * FloatingActionMenu's height was measured wrong when `menu_buttonSpacing` not equals to 0.
 
