@@ -1,4 +1,7 @@
 # Changelog
+## v1.5.5
+* Fixed issue when FAM didn't get opened or closed if some of the menu buttons have visibility - GONE.
+
 ## v1.5.4
 * Fixed issue when the button's color was set to disabled after pressing on its label on Android < 5.0 (issue [#82](https://github.com/Clans/FloatingActionButton/issues/82)).
 * Fixed issue with button's label visibility (issue [#85](https://github.com/Clans/FloatingActionButton/issues/85)).
