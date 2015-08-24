@@ -1,4 +1,12 @@
 # Changelog
+## v1.6.0
+* Added getter and setters for the FAB disabled color.
+* Added option to hide button from menu with animation.
+* Added option to remove all buttons from menu.
+* Added option to add button to the menu at position.
+* **Added option to show a label for the menu button.**
+* Added option to set FAM show and hide animations through XML.
+
 ## v1.5.5
 * Fixed issue when FAM didn't get opened or closed if some of the menu buttons have visibility - GONE.
 
