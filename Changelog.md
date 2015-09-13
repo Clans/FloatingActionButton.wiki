@@ -1,4 +1,12 @@
 # Changelog
+## v1.6.1
+* Added methods to show/hide the whole FAM
+```Java
+FloatingActionMenu#showMenu(boolean animate);
+FloatingActionMenu#hideMenu(boolean animate);
+FloatingActionMenu#toggleMenu(boolean animate);
+```
+
 ## v1.6.0
 * Added getter and setters for the FAB disabled color.
 * Added option to hide button from menu with animation.
