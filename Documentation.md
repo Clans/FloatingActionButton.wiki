@@ -1,4 +1,4 @@
-# Different icons for closed and opened menu
+# Use different icons for closed and opened menu
 [[images/menu_different_icons.gif]]  
 **Example code:**
 ```Java
