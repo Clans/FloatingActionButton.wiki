@@ -1,7 +1,6 @@
 # Different icons for closed and opened menu
-Example code:  
-![](/screenshots/wiki/menu_green_two_icons.gif)
-![Main screen](/screenshots/main_screen.png)
+[[images/menu_different_icons.gif]]  
+**Example code:**
 ```Java
 final FloatingActionMenu fam = (FloatingActionMenu) findViewById(R.id.menu_green);
 AnimatorSet set = new AnimatorSet();
