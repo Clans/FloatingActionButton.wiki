@@ -26,12 +26,12 @@ FloatingActionMenu#toggleMenu(boolean animate);
 * Added option to add button to the menu at position.
 * **Added option to show a label for the `FloatingActionMenu`'s button:**
 ```XML
-fab:menu_fab_label="My label"
+<fab:menu_fab_label="My label">
 ```
 * Added option to set FAM show and hide animations through XML:
 ```XML
-fab:menu_fab_show_animation="@anim/my_show_animation"
-fab:menu_fab_hide_animation="@anim/my_hide_animation"
+<fab:menu_fab_show_animation="@anim/my_show_animation">
+<fab:menu_fab_hide_animation="@anim/my_hide_animation">
 ```
 
 ## v1.5.5
