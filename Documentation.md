@@ -31,3 +31,11 @@ set.setInterpolator(new OvershootInterpolator(2));
 
 fam.setIconToggleAnimatorSet(set);
 ```
+# Change `Label`'s background and text colors
+```Java
+FloatingActionButton fab = (FloatingActionButton) findViewById(R.id.fab);
+fab.setLabelColors(ContextCompat.getColor(this, R.color.grey),
+        ContextCompat.getColor(this, R.color.light_grey),
+        ContextCompat.getColor(this, R.color.white_transparent));
+fab.setLabelTextColor(ContextCompat.getColor(this, R.color.black));
+```
