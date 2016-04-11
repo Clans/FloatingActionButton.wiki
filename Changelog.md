@@ -1,9 +1,13 @@
 # Changelog
+## v1.6.3
+* Fixed Floating Action Menu show/hide animation
+* Added option to change `Label`'s background and text colors programmatically 
+
 ## v1.6.2
 * Fixed OnClickListener on a button's label (issue [#121](https://github.com/Clans/FloatingActionButton/issues/121))
 * Added ColorStateList for Label class
 ```XML
-<fab:menu_labels_textColor="R.color.text_color">
+<fab:menu_labels_textColor="@color/text_color">
 ```
 * Fixed permanent tint in label and button when canceling the click (issue [#153](https://github.com/Clans/FloatingActionButton/issues/153))
 
