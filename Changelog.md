@@ -1,4 +1,12 @@
 # Changelog
+## v1.6.4
+* Added option to use custom fonts for Labels
+* Fixed FAB's position when using progress. (issue [#125](https://github.com/Clans/FloatingActionButton/issues/125))
+* Fixed label long click (issue [#250](https://github.com/Clans/FloatingActionButton/issues/250))
+* Fixed close on touch outside (issue [#248](https://github.com/Clans/FloatingActionButton/issues/248))
+* Fixed changing label's background color on Android 4.4 and lower
+* Added `OnLongClickListener` for menu button
+
 ## v1.6.3
 * Fixed Floating Action Menu show/hide animation
 * Added option to change `Label`'s background and text colors programmatically 
